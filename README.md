@@ -13,7 +13,7 @@ Make sure you have the following packages installed (Arch Linux examples):
 ## Installation
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/skt869/rofi-phone-launcher.git
    cd rofi-phone-launcher
    ```
 
@@ -36,7 +36,7 @@ Make sure you have the following packages installed (Arch Linux examples):
 ## Hyprland Keybind
 Add this to your `hyprland.conf` (or adapt it to your `hyprland.lua` keybinds):
 ```ini
-bind = \$mainMod, D, exec, ~/.config/rofi/scripts/tablet-launcher.sh
+bind = $mainMod, D, exec, ~/.config/rofi/scripts/tablet-launcher.sh
 ```
 
 ## Credits & Notes
